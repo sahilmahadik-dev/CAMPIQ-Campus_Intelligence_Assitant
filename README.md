@@ -1,4 +1,4 @@
-# CAMPIQ – Campus Intelligence Assistant 🤖 
+# CAMPIQ – Campus Intelligence Assistant 🤖
 
 **An AI-Powered College Information and Student Assistance Chatbot**
 
@@ -9,6 +9,7 @@ The chatbot is integrated into a custom website, where users can interact with i
 ---
 
 ## About the Project
+
 CAMPIQ is the name of the chatbot, based on the concept of a Campus Intelligence Assistant.
 
 This project uses **Vidyatech Institute of Technology** as a fictional college for demonstrating the chatbot. The institution is created specifically for this project and does not represent a real college.
@@ -52,7 +53,7 @@ CAMPIQ-Campus-Intelligence-Assistant/
 ├── screenshots/
 │   ├── Response1.png
 │   ├── Response2.png
-│   └── Chatbot_Interface.png
+│   ├── Chatbot_Interface.png
 │   └── Website_homepage.png
 │
 ├── index.html
@@ -84,7 +85,7 @@ It contains nine information sources covering:
 
 Explore the website and interact with the CAMPIQ chatbot:
 
-[Open CAMPIQ Website](YOUR_LIVE_WEBSITE_URL)
+[[Open CAMPIQ Website](YOUR_LIVE_WEBSITE_URL)](https://sahilmahadik-dev.github.io/CAMPIQ-Campus_Intelligence_Assitant/)
 
 ---
 
@@ -103,7 +104,6 @@ Explore the website and interact with the CAMPIQ chatbot:
 <img width="560" height="782" alt="Response1" src="https://github.com/user-attachments/assets/b3d5712d-f6c7-4625-818d-a15a426d6c08" />
 
 <img width="556" height="791" alt="Response2" src="https://github.com/user-attachments/assets/01cb3ca6-7156-44c1-8e59-3f73a965cc61" />
-
 
 ---
 
