@@ -101,10 +101,8 @@ Explore the website and interact with the CAMPIQ chatbot:
 
 ### 3. Chatbot Response
 
-i.
 <img width="560" height="782" alt="Response1" src="https://github.com/user-attachments/assets/b3d5712d-f6c7-4625-818d-a15a426d6c08" />
 
-ii.
 <img width="556" height="791" alt="Response2" src="https://github.com/user-attachments/assets/01cb3ca6-7156-44c1-8e59-3f73a965cc61" />
 
 
