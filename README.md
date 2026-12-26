@@ -9,7 +9,6 @@ The chatbot is integrated into a custom website, where users can interact with i
 ---
 
 ## About the Project
-
 CAMPIQ is the name of the chatbot, based on the concept of a Campus Intelligence Assistant.
 
 This project uses **Vidyatech Institute of Technology** as a fictional college for demonstrating the chatbot. The institution is created specifically for this project and does not represent a real college.
