@@ -85,7 +85,7 @@ It contains nine information sources covering:
 
 Explore the website and interact with the CAMPIQ chatbot:
 
-[[Open CAMPIQ Website](YOUR_LIVE_WEBSITE_URL)](https://sahilmahadik-dev.github.io/CAMPIQ-Campus_Intelligence_Assitant/)
+[View Live Website](https://sahilmahadik-dev.github.io/CAMPIQ-Campus_Intelligence_Assitant/)
 
 ---
 
