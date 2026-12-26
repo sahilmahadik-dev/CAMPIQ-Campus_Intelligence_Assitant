@@ -93,7 +93,7 @@ Explore the website and interact with the CAMPIQ chatbot:
 
 ### 1. Website Homepage
 
-<img width="1887" height="912" alt="Website_homepage" src="https://github.com/user-attachments/assets/4d8d0320-bf3d-4c0f-9c79-d792c4e41371" />
+<img width="1896" height="910" alt="Website_homepage" src="https://github.com/user-attachments/assets/12640686-38b9-4f8f-b65c-10eeae9bf748" />
 
 ### 2. CAMPIQ Chatbot Interface
 
