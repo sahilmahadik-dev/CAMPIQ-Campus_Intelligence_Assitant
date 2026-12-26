@@ -1,4 +1,4 @@
-# CAMPIQ – Campus Intelligence Assistant
+# CAMPIQ – Campus Intelligence Assistant 🤖 
 
 **An AI-Powered College Information and Student Assistance Chatbot**
 
@@ -118,8 +118,4 @@ Vidyatech Institute of Technology is a fictional institution created for this pe
 
 **Sahil R. Mahadik**
 
-GitHub:[GitHub Profile](https://github.com/sahilmahadik-dev)
-
----
-
-*CAMPIQ – Your Smart Campus Companion.*
+GitHub: [GitHub Profile](https://github.com/sahilmahadik-dev)
